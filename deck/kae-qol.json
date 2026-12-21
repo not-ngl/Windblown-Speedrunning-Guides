@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "gameVersion": "Version 0.8",
+  "timestamp": "2026-12-20T18:40:36.591Z",
+  "endless": false,
+  "deck": {
+    "weapons": [
+      "Boomerang",
+      "Sharp Sisters",
+      "Fish Knife",
+      "Telepike",
+      "Hibiki's Umbrella",
+      "Ravenblade",
+      "Fishing Rod",
+      "Katars"
+    ],
+    "trinkets": [
+      "Burn Aura",
+      "Fury",
+      "Grenade",
+      "Ultra Laser",
+      "Smokey Dokey",
+      "Chrono Catch",
+      "Fireworks",
+      "Bomb",
+      "Detonado",
+      "Death Orb",
+      "Blade Storm",
+      "Wind Gust",
+      "Bleed Aura",
+      "Ethereal Barrage",
+      "L-BR0",
+      "Leafade",
+      "Mark Zone",
+      "Frost Nova",
+      "Curse Trap",
+      "Goo Bomb"
+    ],
+    "magifishes": [
+      "Gobbling Fish",
+      "Protector Fish"
+    ],
+    "gifts": [
+      "Countless Scythes",
+      "Extended Scythe",
+      "Fast Scythe",
+      "Merged Scythe",
+      "Persistent Scythe",
+      "Powerful Scythe",
+      "Trinket Scythe",
+      "Double Rush",
+      "Heavy Rush",
+      "Powerful Rush",
+      "Rush Trinkets",
+      "Burning Mark",
+      "Critical Mark",
+      "Spread Mark",
+      "Trinket Mark",
+      "Cursed Criticals",
+      "Corrosive Trinkets",
+      "Dissolve",
+      "Hemorrhage",
+      "Heavy Bleeding",
+      "Blood Gush",
+      "Bleeding Criticals",
+      "Power Refill",
+      "Deadly Refill",
+      "Critical Refill",
+      "Brutal Trinkets",
+      "Critical Blast",
+      "Enhanced Blast",
+      "Persistent Brutality",
+      "Powerful Brutality",
+      "Incandescent Burn",
+      "Intense Burn",
+      "Critical Echo",
+      "Spread Echo",
+      "Deep Freeze",
+      "Intense Freeze",
+      "Cruel Goo",
+      "Enduring Goo",
+      "Deadly Extension"
+    ],
+    "hexes": [
+      "Affliction Blast Hex",
+      "Melee Hex",
+      "Rush Hex",
+      "Ranged Hex",
+      "Affliction Hex",
+      "Brutality Hex",
+      "Pool Hex",
+      "Power Blast Hex",
+      "Curse Hex",
+      "Echo Hex",
+      "Mark Hex"
+    ]
+  },
+  "build": {
+    "weapons": [
+      null,
+      null
+    ],
+    "trinkets": [
+      null,
+      null
+    ],
+    "magifishes": [
+      null
+    ],
+    "backpack": null,
+    "hexes": [
+      null
+    ],
+    "gifts": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  }
+}

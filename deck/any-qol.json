@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "gameVersion": "Version 0.8",
+  "timestamp": "2026-12-20T18:28:01.144Z",
+  "endless": false,
+  "deck": {
+    "weapons": [
+      "Charged Blade",
+      "Cuprik's Hammer",
+      "Golem Flail",
+      "Heavy Blade",
+      "Katars",
+      "Ravenblade",
+      "Worm Claws",
+      "Fish Knife"
+    ],
+    "trinkets": [
+      "Ultra Laser",
+      "Wind Gust",
+      "Smokey Dokey",
+      "Frost Nova",
+      "Fury",
+      "Grenade",
+      "Bomb",
+      "Death Orb",
+      "Blade Storm",
+      "Fireworks",
+      "Chrono Catch",
+      "Detonado",
+      "Leafade",
+      "Curse Trap",
+      "Burn Aura",
+      "Bleed Aura",
+      "Ethereal Barrage",
+      "Mark Zone"
+    ],
+    "magifishes": [
+      "Gobbling Fish",
+      "Boing Fish"
+    ],
+    "gifts": [
+      "Countless Scythes",
+      "Extended Scythe",
+      "Fast Scythe",
+      "Merged Scythe",
+      "Persistent Scythe",
+      "Powerful Scythe",
+      "Trinket Scythe",
+      "Double Rush",
+      "Heavy Rush",
+      "Powerful Rush",
+      "Rush Trinkets",
+      "Burning Mark",
+      "Critical Mark",
+      "Spread Mark",
+      "Trinket Mark",
+      "Intense Freeze",
+      "Critical Echo",
+      "Echoing Hits",
+      "Spread Echo",
+      "Corrosive Trinkets",
+      "Dissolve",
+      "Brutal Trinkets",
+      "Aggressive Alterattacks",
+      "Deadly Refill",
+      "Power Refill",
+      "Critical Refill",
+      "Enhanced Blast",
+      "Critical Blast",
+      "Heavy Bleeding",
+      "Hemorrhage",
+      "Powerful Brutality",
+      "Persistent Brutality",
+      "Intense Burn",
+      "Incandescent Burn",
+      "Persistent Curse",
+      "Weakening Curse",
+      "Enduring Goo",
+      "Cruel Goo"
+    ],
+    "hexes": [
+      "Affliction Blast Hex",
+      "Melee Hex",
+      "Affliction Hex",
+      "Rush Hex",
+      "Pool Hex",
+      "Brutality Hex",
+      "Critical Hex",
+      "Power Blast Hex",
+      "Curse Hex",
+      "Echo Hex",
+      "Weapon Hex",
+      "Mark Hex",
+      "Random Eroding Hex",
+      "Random Trade Hex"
+    ]
+  },
+  "build": {
+    "weapons": [
+      null,
+      null
+    ],
+    "trinkets": [
+      null,
+      null
+    ],
+    "magifishes": [
+      null
+    ],
+    "backpack": null,
+    "hexes": [
+      null
+    ],
+    "gifts": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  }
+}

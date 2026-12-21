@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "gameVersion": "Version 0.10",
+  "timestamp": "2026-12-20T18:22:12.516Z",
+  "endless": false,
+  "deck": {
+    "weapons": [
+      "Charged Blade",
+      "Cuprik's Hammer",
+      "Golem Flail",
+      "Heavy Blade",
+      "Katars",
+      "Ravenblade",
+      "Worm Claws",
+      "Jar"
+    ],
+    "trinkets": [
+      "Ultra Laser",
+      "Wind Gust",
+      "Smokey Dokey",
+      "Frost Nova",
+      "Fury",
+      "Grenade",
+      "Bomb",
+      "Death Orb",
+      "Blade Storm",
+      "Fireworks",
+      "Chrono Catch",
+      "Detonado"
+    ],
+    "magifishes": [
+      "Gobbling Fish",
+      "Boing Fish"
+    ],
+    "gifts": [
+      "Countless Scythes",
+      "Extended Scythe",
+      "Fast Scythe",
+      "Merged Scythe",
+      "Persistent Scythe",
+      "Powerful Scythe",
+      "Trinket Scythe",
+      "Double Rush",
+      "Heavy Rush",
+      "Powerful Rush",
+      "Rush Trinkets",
+      "Fast Pets",
+      "Large Pets",
+      "Powerful Pets",
+      "Burning Mark",
+      "Critical Mark",
+      "Exhilarating Mark",
+      "Spread Mark",
+      "Trinket Mark",
+      "Intense Freeze",
+      "Enhanced Blades",
+      "Multiple Blades",
+      "Returning Blades",
+      "Critical Echo",
+      "Echoing Hits",
+      "Spread Echo",
+      "Refilling Crystallize",
+      "Corrosive Trinkets",
+      "Dissolve",
+      "Large Pools",
+      "Sticky Pools",
+      "Brutal Trinkets",
+      "Aggressive Alterattacks",
+      "Swiftness",
+      "Deadly Refill",
+      "Power Refill",
+      "Critical Refill",
+      "Energised Trinkets"
+    ],
+    "hexes": [
+      "Affliction Blast Hex",
+      "Melee Hex",
+      "Ranged Hex",
+      "Affliction Hex",
+      "Overwhelm Hex",
+      "Rush Hex",
+      "Simple Hex",
+      "Pool Hex",
+      "Brutality Hex",
+      "Critical Hex",
+      "Power Blast Hex",
+      "Speed Hex",
+      "Trinket Hex",
+      "Random Chrysalis Hex",
+      "Curse Hex",
+      "Echo Hex",
+      "Random Eroding Hex",
+      "Weapon Hex",
+      "Random Trade Hex",
+      "Mark Hex"
+    ]
+  },
+  "build": {
+    "weapons": [
+      null,
+      null
+    ],
+    "trinkets": [
+      null,
+      null
+    ],
+    "magifishes": [
+      null
+    ],
+    "backpack": null,
+    "hexes": [
+      null
+    ],
+    "gifts": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  }
+}
